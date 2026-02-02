@@ -1,5 +1,7 @@
 # PCL-Lite Documentation
 
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="160" alt="PCL-Lite logo" /> <strong>PCL-Lite</strong></p>
+
 **PCL-Lite** is a lightweight, portable implementation of the [Persona Control Language (PCL)](https://github.com/personamanagmentlayer/pcl) protocol. It turns any AI chat (ChatGPT, Claude, Gemini, DeepSeek, Cursor) into a **multi-agent orchestration system** with no external infrastructure.
 
 Copy a **bootstrap** into your chat → use `/persona` commands → get structured output (prompts, scripts, specs). One bootstrap per conversation for best results.
