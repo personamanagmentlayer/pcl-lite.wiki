@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="200" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="400" alt="PCL-Lite logo" /> **PCL-Lite**</p>
 
 ---
 
