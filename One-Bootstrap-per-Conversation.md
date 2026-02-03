@@ -1,3 +1,7 @@
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="120" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+
+---
+
 # One bootstrap per conversation (recommended)
 
 We recommend using **one bootstrap per conversation**. This keeps the model focused on one domain (Standard, Image, Video, Audio, or Slides), so personas and constraints stay coherent and results are easier to optimize.

@@ -1,3 +1,7 @@
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="120" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+
+---
+
 # Slides
 
 Bootstrap for **presentations, pitch decks, storytelling, slide design**. 12 personas, 6 teams.

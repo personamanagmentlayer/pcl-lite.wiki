@@ -1,3 +1,7 @@
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="120" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+
+---
+
 # Image
 
 Bootstrap for **visual design, illustrations, brand assets, accessibility, print, social visuals**. 12 personas, 6 teams.

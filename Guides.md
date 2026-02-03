@@ -1,3 +1,7 @@
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="120" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+
+---
+
 # PCL-Lite — Usage Guides
 
 This page is the **index of usage guides**: how to use each bootstrap and where to generate or paste output (copy-paste or same chat).

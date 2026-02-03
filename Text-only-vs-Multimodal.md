@@ -1,3 +1,7 @@
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="120" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+
+---
+
 # Text-only vs multimodal AI
 
 PCL-Lite always gives you **text** in the chat: prompts, scripts, specs, structure. What you do next depends on whether your AI can **generate** image, video, audio, or slides.

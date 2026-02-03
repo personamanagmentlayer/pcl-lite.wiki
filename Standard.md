@@ -1,3 +1,7 @@
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="120" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+
+---
+
 # Standard (general)
 
 Bootstrap for **architecture, development, DevOps, teams, and general personas**. 22 personas, 10 teams.

@@ -1,3 +1,7 @@
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="120" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+
+---
+
 # Examples to try — verify that PCL-Lite works
 
 Use these **copy-paste examples** to check that each bootstrap works in your chat. For each example: paste the **bootstrap** first (first message), wait for the **Ready** confirmation, then run the **commands** below.

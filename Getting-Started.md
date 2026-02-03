@@ -1,3 +1,7 @@
+<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="120" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+
+---
+
 # Getting Started
 
 1. **Choose a bootstrap** — Match your task: [Standard](Standard) (general), [Image](Image), [Video](Video), [Audio](Audio), or [Slides](Slides). Get the file from the [repo](https://github.com/personamanagmentlayer/pcl-lite) (root or `bootstrap-image/`, `bootstrap-video/`, etc.).
