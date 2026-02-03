@@ -1,4 +1,9 @@
-<p align="center"><img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="400" alt="PCL-Lite logo" /> **PCL-Lite**</p>
+<p align="center">
+<img src="https://github.com/personamanagmentlayer/pcl-lite/raw/main/logo/logo.png" width="400" alt="PCL-Lite logo" /><br/>
+<strong>PCL-Lite</strong><br/>
+<em>The World's First Programming Language for AI Persona Management</em><br/>
+Make AI behavior programmable, portable, and predictable.
+</p>
 
 ---
 
